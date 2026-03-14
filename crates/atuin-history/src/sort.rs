@@ -16,9 +16,9 @@ pub fn sort(query: &str, input: Vec<History>) -> Vec<History> {
         .map(|h| {
             // If history is _prefixed_ with the query, score it more highly
             let score = if h.command.starts_with(query) {
-                2.0
+                100.0
             } else if h.command.contains(query) {
-                1.75
+                100.0
             } else {
                 1.0
             };
